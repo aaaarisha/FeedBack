@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FeedBack</string>
+    <string name="Exit">Выход</string>
+    <string name="Thnk_u">Благодарим Вас за участие в опросе!</string>
+    <string name="Your_feedback">Ваш FeedBack</string>
+    <string name="back">Back</string>
+    <string name="comment">Ваши ожидания</string>
+    <string name="congrats_you">Благодарим Вас за участие</string>
+    <string name="correct">Вы ответили верно на 5 из 10</string>
+    <string name="correct5">5 правильно</string>
+    <string name="feed">Feed</string>
+    <string name="feedback">FeedBack</string>
+    <string name="feedback_app">FeedBack app</string>
+    <string name="forms">Выбрать форму</string>
+    <string name="game">Игра \"Составь слово\"</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="name">Name</string>
+    <string name="questionCon">Какую форму обучения Вы предпочитаете?</string>
+    <string name="question_con">В какой степени Вы будете использовать полученные знания в своей профессиональной деятельности?</string>
+    <string name="rulse">Правила: Прочитайте вопрос.Из предложенных перемешанных букв составьте правильное слово, которое лучше всего отвечает на вопрос.</string>
+    <string name="select">Выбрать категорию</string>
+    <string name="words">Буквы:</string>
+    <string name="wrong5">5 неправильно</string>
+</resources>

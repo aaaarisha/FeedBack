@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#41477f</color>
+    <color name="black">#ff000000</color>
+    <color name="blue">#777fc8</color>
+    <color name="blue_background">#e8e9f9</color>
+    <color name="correct">#abf4bb</color>
+    <color name="grey">#e8e6e6</color>
+    <color name="grey_dark">#a5a5a5</color>
+    <color name="icon_background">#3fffffff</color>
+    <color name="orange">#fe8b27</color>
+    <color name="orange_background">#fbebd8</color>
+    <color name="orange_light">#f9aa64</color>
+    <color name="white">#ffffffff</color>
+    <color name="wrong">#fd9a9a</color>
+</resources>
